@@ -1,0 +1,58 @@
+SETE LOOKS, UM GIRO: os 8 pedidos, com etiquetas para trocar
+
+1) Na ficha abaixo, apague ESCREVA AQUI nas três primeiras linhas e escreva o seu. Pode ser em português. Os sete looks já vêm com os nossos: mude só os que quiser.
+2) Copie este arquivo inteiro e cole na sua IA (Muse, ChatGPT, Claude, Gemini).
+
+Para a IA: leia a FICHA, traduza para o inglês o que estiver em português, e troque cada etiqueta <<ASSIM>> pelo texto da ficha, nos 8 pedidos. Não mude nenhuma outra palavra. Devolva os 8 pedidos prontos, um por bloco, sem nenhuma etiqueta sobrando.
+
+========== FICHA ==========
+--- TROQUE SEMPRE ---
+<<PESSOA>> = ESCREVA AQUI
+     (man ou woman. O nosso era: woman)
+<<ROSTO>> = ESCREVA AQUI
+     (idade, pele, cabelo, barba, uma marca. O nosso era: 24, deep brown skin, long thin box braids with gold cuffs, tiny nose stud)
+<<CORPO>> = ESCREVA AQUI
+     (seu jeito: magro, alto, quadril largo. O nosso era: Fit, small waist, long legs)
+
+--- TROQUE SE QUISER ---
+<<LOOK-1>> = a short white fitted T-shirt, light blue wide-leg jeans, white trainers
+<<LOOK-2>> = a floor-length emerald green satin evening dress with thin straps and a high side slit, gold heels, long gold earrings
+<<LOOK-3>> = a tangerine orange sports top and matching high-waisted leggings, white running shoes, a grey towel over one shoulder
+<<LOOK-4>> = a long camel wool coat open over a cream turtleneck and dark brown trousers, a big burgundy scarf, brown boots
+<<LOOK-5>> = a carnival outfit: a short fringe jacket in shiny magenta, turquoise and yellow, a sequined turquoise top, high-waisted magenta shorts, glittering platform boots
+<<LOOK-6>> = a long flowing sunflower yellow beach dress with an open back tied at the neck, flat leather sandals, a wide straw hat in the hanging hand
+<<LOOK-7>> = a sharply tailored cobalt blue trouser suit with a white silk blouse, pointed nude heels
+
+========== OS 8 PEDIDOS ==========
+
+### FOTO DO LOOK 1 (pule se você já tem a sua foto de corpo inteiro)
+
+Full-length vertical 9:16 fashion photo, straight on, camera at chest height, seamless plain light warm grey studio paper behind and below, soft even daylight from the left, real skin with pores, sharp everywhere. No text, no logos, nothing printed on the clothes. One adult <<PESSOA>>, two arms, five fingers per hand. Image 1 is the <<PESSOA>>'s face: keep it exactly: <<ROSTO>>. <<CORPO>>. The <<PESSOA>> stands in the middle, whole body with feet in the frame and a little space above the head and below the feet, weight on the left leg, right hand on the hip, left arm relaxed, chin up, a confident small smile, looking into the camera. The clothes adapt to the body, never the body to the clothes. Outfit: <<LOOK-1>>.
+
+### FOTO DO LOOK 2 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-2>>.
+
+### FOTO DO LOOK 3 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-3>>.
+
+### FOTO DO LOOK 4 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-4>>.
+
+### FOTO DO LOOK 5 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-5>>.
+
+### FOTO DO LOOK 6 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-6>>.
+
+### FOTO DO LOOK 7 (anexe sempre a foto do look 1)
+
+Edit image 1. Only the clothes and shoes change. The same <<PESSOA>>, the same face, hair, body shape, pose, hand on the hip, height in the frame, wall, floor, light and framing stay exactly the same. The clothes adapt to the body, never the body to the clothes. Nothing printed on the clothes, no logos, no text. Two arms, five fingers per hand. New outfit: <<LOOK-7>>.
+
+### O GIRO (o mesmo para as 7 fotos, 2 segundos cada)
+
+One unbroken shot at real speed, fixed camera, no zoom. From the pose the <<PESSOA>> at once swings the hips and turns the whole body sharply to the left in one quick, confident dance move, so that hair and clothes swirl; the feet stay on the spot, the eyes come back to the camera with a smile. Nobody speaks. Face, clothes, wall and light do not change. The clothes are completely plain, without any label or patch. No text.
